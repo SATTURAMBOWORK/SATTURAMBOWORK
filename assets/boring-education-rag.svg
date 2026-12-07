@@ -23,8 +23,8 @@
   </defs>
 
   <rect class="bg" width="900" height="300" rx="14"/>
-  <text x="30" y="38" class="tag">NEURA AI · AI/LLM ENGINEERING INTERN</text>
-  <text x="30" y="64" class="head">LangGraph customer-support agent</text>
+  <text x="30" y="38" class="tag">THE BORING EDUCATION · GENERATIVE AI INTERN</text>
+  <text x="30" y="64" class="head">RAG question answering over educational content</text>
 
   <!-- edges -->
   <path class="edge" d="M210 140 H240"/><path class="flow" d="M210 140 H240"/>
@@ -33,23 +33,23 @@
 
   <!-- nodes -->
   <rect class="node pulse p1" x="30"  y="100" width="180" height="80" rx="10"/>
-  <text x="120" y="133" class="title" text-anchor="middle">Intent</text>
-  <text x="120" y="155" class="sub" text-anchor="middle">classification</text>
+  <text x="120" y="133" class="title" text-anchor="middle">Ingestion</text>
+  <text x="120" y="155" class="sub" text-anchor="middle">500+ learning resources</text>
 
   <rect class="node pulse p2" x="240" y="100" width="180" height="80" rx="10"/>
-  <text x="330" y="133" class="title" text-anchor="middle">Parameter</text>
-  <text x="330" y="155" class="sub" text-anchor="middle">extraction</text>
+  <text x="330" y="133" class="title" text-anchor="middle">Embeddings</text>
+  <text x="330" y="155" class="sub" text-anchor="middle">10,000+ chunks</text>
 
   <rect class="node pulse p3" x="450" y="100" width="180" height="80" rx="10"/>
-  <text x="540" y="133" class="title" text-anchor="middle">Tool selection</text>
-  <text x="540" y="155" class="sub" text-anchor="middle">5 internal tools</text>
+  <text x="540" y="133" class="title" text-anchor="middle">Vector search</text>
+  <text x="540" y="155" class="sub" text-anchor="middle">+ metadata filtering</text>
 
   <rect class="node pulse p4" x="660" y="100" width="210" height="80" rx="10"/>
-  <text x="765" y="133" class="title" text-anchor="middle">Response</text>
-  <text x="765" y="155" class="sub" text-anchor="middle">generation</text>
+  <text x="765" y="133" class="title" text-anchor="middle">Grounded answer</text>
+  <text x="765" y="155" class="sub" text-anchor="middle">LLM via REST API</text>
 
-  <!-- reliability layer -->
+  <!-- optimization layer -->
   <rect class="guard" x="30" y="210" width="840" height="56" rx="10"/>
-  <text x="450" y="235" class="gtext" text-anchor="middle">RELIABILITY LAYER</text>
-  <text x="450" y="254" class="sub" text-anchor="middle">Pydantic-validated tool arguments  ·  retries with exponential backoff  ·  controlled fallbacks</text>
+  <text x="450" y="235" class="gtext" text-anchor="middle">OPTIMIZATION</text>
+  <text x="450" y="254" class="sub" text-anchor="middle">+25% retrieval relevance  ·  −35% document processing time  ·  prompt engineering &amp; embedding evaluation</text>
 </svg>

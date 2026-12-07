@@ -20,7 +20,7 @@
 ### 🚀 About me
 
 - 🎓 Pre-final year B.E. Computer Science (AI/ML) at **The National Institute of Engineering, Mysore** (2023–2027)
-- 🤖 Former **AI/LLM Engineering Intern at Neura AI**, building production LLM agents
+- 🤖 Former **Generative AI Intern at The Boring Education**, building RAG systems over educational content
 - 🛠️ I build production-style systems: multi-tenant backends, real-time features, RAG pipelines, containerized deployments
 - 🏆 2nd place in a college-wide DSA competition (Aug 2025) · Rank 11 / 800 on Codolio
 - 💼 Looking for **fresher SDE / AI engineering roles and internships**
@@ -29,21 +29,23 @@
 
 ### 💼 Experience
 
-#### 🤖 AI/LLM Engineering Intern · **Neura AI**
+#### 🤖 Generative AI Intern · **The Boring Education** · Jul 2026 – Aug 2026
 
 <p align="center">
-  <img src="./assets/neura-agent.svg" width="100%" alt="LangGraph agent pipeline built at Neura AI" />
+  <img src="./assets/boring-education-rag.svg" width="100%" alt="RAG pipeline built at The Boring Education" />
 </p>
 
-- Built a **LangGraph state machine** for a customer-support agent covering **intent classification → parameter extraction → tool selection → response generation**
-- Integrated **5 internal tools** through **LLM function calling**
-- Made agent execution reliable with **Pydantic-validated tool arguments**, **retries with exponential backoff** and **controlled fallbacks**
+- Developed **LLM-powered Retrieval-Augmented Generation (RAG)** systems using **Python, LangChain and OpenAI APIs** for context-aware question answering over educational content, processing **500+ learning resources**
+- Built AI-powered backend services with **FastAPI, FAISS and MongoDB**: document ingestion, embedding generation, vector similarity search and REST APIs for semantic retrieval across **10,000+ document chunks**
+- Optimized RAG workflows through **prompt engineering, metadata filtering, embedding evaluation and retrieval optimization**, improving retrieval relevance by **25%** and cutting document processing time by **35%**
 
 <p>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Function%20Calling-412991?style=flat-square" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 </p>
 
 ---
